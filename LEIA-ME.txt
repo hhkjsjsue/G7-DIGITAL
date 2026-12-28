@@ -1,0 +1,18 @@
+G7 DIGITAL — VERSÃO PREMIUM | PACOTE PREPARADO
+
+Conteúdo:
+- index.html: site institucional responsivo.
+- assets/logo.svg: logotipo vetorial criado para substituir o arquivo ausente.
+- assets/logo.png: ícone do site.
+- backup-original/index-original.html: cópia do HTML recebido, sem alterações.
+
+WhatsApp comercial configurado: +55 17 99772-4237.
+
+PUBLICAÇÃO
+Este é um site estático e pode ser publicado em Cloudflare Pages por upload direto dos arquivos do projeto (a pasta que contém index.html e assets). Não envie a pasta backup-original como raiz publicada.
+
+PAINEL ADMINISTRATIVO
+O painel com login ainda não está ativo neste pacote. Para fazê-lo com segurança, é necessário conectar um repositório Git (por exemplo, GitHub) e configurar o CMS/autenticação no provedor. Não coloque senhas em HTML ou JavaScript público.
+
+IMPORTANTE
+Os itens de portfólio e depoimentos continuam identificados como demonstrativos/reservados; substitua por trabalhos e avaliações reais somente com autorização.
